@@ -1,0 +1,26 @@
+﻿id_menu,nama_menu,kategori,harga,kalori_kkal,gula_gram,lemak_gram,alergen,hewani,rasa,metode_masak,tersedia
+M01,Nasi Merah,karbohidrat,6000,160,0.5,1.2,none,False,netral,rebus_kukus,True
+M02,Nasi Putih,karbohidrat,5000,180,0.2,0.5,none,False,netral,rebus_kukus,True
+M03,Kentang Kukus,karbohidrat,7000,140,1.0,0.3,none,False,netral,rebus_kukus,True
+M04,Nasi Uduk Mini,karbohidrat,7500,230,1.2,7.0,none,False,gurih,rebus_kukus,True
+M05,Ayam Bakar Madu,protein,14000,260,6.0,8.5,none,True,manis,bakar,True
+M06,Ayam Kukus Jahe,protein,13000,190,0.5,5.0,none,True,gurih,rebus_kukus,True
+M07,Dada Ayam Panggang,protein,15000,210,1.0,4.5,none,True,gurih,bakar,True
+M08,Ikan Kembung Bakar,protein,14500,220,1.5,6.5,ikan,True,gurih,bakar,True
+M09,Ikan Lele Goreng,protein,12000,250,0.5,13.0,ikan,True,gurih,goreng,True
+M10,Tahu Kukus Daun,protein,5000,110,0.5,4.0,kedelai,False,netral,rebus_kukus,True
+M11,Tempe Bacem,protein,6000,150,5.5,4.5,kedelai,False,manis,tumis,True
+M12,Tumis Buncis Tempe,sayur,5000,95,2.0,3.5,kedelai,False,gurih,tumis,True
+M13,Sayur Bayam Bening,sayur,5000,55,0.8,0.4,none,False,netral,rebus_kukus,True
+M14,Capcay Kuah Sayur,sayur,8000,110,2.2,3.0,none,False,gurih,tumis,True
+M15,Lalapan Kol Timun,sayur,4000,40,1.2,0.2,none,False,netral,rebus_kukus,True
+M16,Tumis Kangkung Terasi,sayur,6500,90,1.5,4.2,udang,True,pedas,tumis,True
+M17,Telur Rebus,protein,4500,80,0.2,5.5,telur,True,netral,rebus_kukus,True
+M18,Telur Balado,protein,7000,155,1.5,11.0,telur,True,pedas,tumis,True
+M19,Pepes Tahu Jamur,protein,7500,130,1.0,5.0,kedelai,False,gurih,rebus_kukus,True
+M20,Ayam Suwir Pedas,protein,13500,220,2.0,8.0,none,True,pedas,tumis,True
+M21,Tahu Goreng Krispi,protein,5500,165,0.5,10.5,kedelai,False,gurih,goreng,True
+M22,Nasi Jagung,karbohidrat,6500,150,0.8,1.5,none,False,netral,rebus_kukus,True
+M23,Urap Sayur Kelapa,sayur,7000,120,1.8,6.0,kelapa,False,gurih,rebus_kukus,True
+M24,Brokoli Garlic Tumis,sayur,9000,85,1.2,3.2,none,False,gurih,tumis,True
+M25,Ikan Tongkol Balado,protein,14000,235,2.5,9.0,ikan,True,pedas,tumis,True

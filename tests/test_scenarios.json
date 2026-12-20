@@ -1,0 +1,57 @@
+﻿[
+  {
+    "id": "TC01",
+    "nama": "Mahasiswa Normal (Anggaran Ketat)",
+    "target_kalori": 450,
+    "batas_gula": 15,
+    "diet": "None",
+    "alergi": [],
+    "anggaran_max": 28000,
+    "preferensi_rasa": "gurih",
+    "preferensi_masak": "tumis"
+  },
+  {
+    "id": "TC02",
+    "nama": "Alergi Telur & Kedelai",
+    "target_kalori": 450,
+    "batas_gula": 15,
+    "diet": "None",
+    "alergi": ["telur", "kedelai"],
+    "anggaran_max": 35000,
+    "preferensi_rasa": "pedas",
+    "preferensi_masak": "bakar"
+  },
+  {
+    "id": "TC03",
+    "nama": "Diet Vegetarian",
+    "target_kalori": 350,
+    "batas_gula": 15,
+    "diet": "Vegetarian",
+    "alergi": [],
+    "anggaran_max": 25000,
+    "preferensi_rasa": "netral",
+    "preferensi_masak": "rebus_kukus"
+  },
+  {
+    "id": "TC04",
+    "nama": "Diet Rendah Gula",
+    "target_kalori": 420,
+    "batas_gula": 10,
+    "diet": "Rendah Gula",
+    "alergi": [],
+    "anggaran_max": 32000,
+    "preferensi_rasa": "netral",
+    "preferensi_masak": "rebus_kukus"
+  },
+  {
+    "id": "TC05",
+    "nama": "Kasus Batas (Anggaran Sangat Rendah)",
+    "target_kalori": 600,
+    "batas_gula": 10,
+    "diet": "Vegetarian",
+    "alergi": ["kedelai"],
+    "anggaran_max": 5000,
+    "preferensi_rasa": "manis",
+    "preferensi_masak": "goreng"
+  }
+]
