@@ -1,4 +1,4 @@
-﻿id_menu,nama_menu,kategori,harga,kalori_kkal,gula_gram,lemak_gram,alergen,hewani,rasa,metode_masak,tersedia
+id_menu,nama_menu,kategori,harga,kalori_kkal,gula_gram,lemak_gram,alergen,hewani,rasa,metode_masak,tersedia
 M01,Nasi Merah,karbohidrat,6000,160,0.5,1.2,none,False,netral,rebus_kukus,True
 M02,Nasi Putih,karbohidrat,5000,180,0.2,0.5,none,False,netral,rebus_kukus,True
 M03,Kentang Kukus,karbohidrat,7000,140,1.0,0.3,none,False,netral,rebus_kukus,True

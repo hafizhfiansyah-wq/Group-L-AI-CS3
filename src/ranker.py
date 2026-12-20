@@ -1,4 +1,4 @@
-﻿def rank_packages(packages, scorer, profile, top_k=3, w_kalori=0.5, w_harga=0.5):
+def rank_packages(packages, scorer, profile, top_k=3, w_kalori=0.5, w_harga=0.5):
     target_kal = float(profile.get("target_kalori", 500))
     anggaran_max = max(float(profile.get("anggaran_max", 30000)), 1.0)
     pref_rasa = (profile.get("preferensi_rasa") or "").strip().lower()

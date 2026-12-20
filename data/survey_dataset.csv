@@ -1,4 +1,4 @@
-﻿id_responden,fitur_rasa,fitur_metode_masak,fitur_protein,fitur_kepadatan_kalori,label_suka
+id_responden,fitur_rasa,fitur_metode_masak,fitur_protein,fitur_kepadatan_kalori,label_suka
 R001,gurih,tumis,ayam,sedang,True
 R002,pedas,bakar,ikan,sedang,True
 R003,netral,rebus_kukus,nabati,ringan,True

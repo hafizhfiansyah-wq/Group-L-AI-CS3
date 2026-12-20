@@ -1,4 +1,4 @@
-﻿# Group-L-AI-CS3 - Milestone 3 Prototype
+# Group-L-AI-CS3 - Milestone 3 Prototype
 
 Sistem Rekomendasi Menu Sehat Kantin Kampus Berbasis Aturan Gizi, Inferensi Probabilistik (Bayes), dan Penjelasan Bahasa Alami (Topik 17 - Kecerdasan Artifisial, Universitas Pertamina).
 

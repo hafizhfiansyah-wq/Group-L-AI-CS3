@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 
 DOMAINS = {
     "rasa": {"gurih", "pedas", "manis", "netral"},

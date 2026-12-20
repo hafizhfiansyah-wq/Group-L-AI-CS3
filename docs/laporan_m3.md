@@ -1,4 +1,4 @@
-﻿# Laporan Singkat Hasil Uji Awal — Milestone 3 (Grup L)
+# Laporan Singkat Hasil Uji Awal — Milestone 3 (Grup L)
 
 ## 1. Ringkasan Prototipe Versi 1
 Prototipe inti mengimplementasikan tiga modul utama dari arsitektur M2:

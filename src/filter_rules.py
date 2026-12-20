@@ -1,4 +1,4 @@
-﻿import csv
+import csv
 import itertools
 
 def _parse_bool(val):
